@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Course -</title>
+    <link rel="icon" href="./img/newCourse.jpeg"/>
+    <meta name="keywords" content ="courses , new course , Instructor">
+</head>
+<body>
+   <h1>Add New Course</h1>
+
+   <form>
+
+<fieldset>
+<legend> <h2>Course Details</h2></legend>
+<label for="courseName">Course Name</label>
+<input type="text" id="courseName" name="courseName" placeholder="Enter course Name" required />
+<br/>
+<label for="coursePrice">Course Price </label>
+<input type="number" id="coursePrice" name="coursePrice"   title="Price in USD"  placeholder="Enter course price" min="1" required/> 
+<br/>
+<label for="courseImage">Course Image </label>
+<input type="file" id="courseImage" name="courseImage" />
+<br/>
+<br/>
+<label  title="courseMode">Course Mode </label>
+<input type="radio"  name="courseMode" value="online " required />
+<label  >online </label>
+<input type="radio" name="courseMode" value="offline"/>
+<label  >offline </label>
+<br />
+
+<br/>
+ <label >Choose Instructor(s):</label>
+ <br />
+<input type="checkbox" id="aya" name="instructor" value="Aya" />
+<label for="aya" >Aya</label>
+<br />
+
+<input type="checkbox" id="shahd" name="instructor" value="Shahd" />
+<label for="shahd">Shahd</label>
+<br />
+
+<input type="checkbox" id="tariq" name="instructor" value="Tariq" />
+<label for="tariq">Tariq</label>
+<br />
+
+<input type="checkbox" id="asmaa" name="instructor" value="Asmaa" />
+<label for="asmaa">Asmaa</label>
+<br />
+<br />
+
+<input type="submit" />
+<input type="reset"/>
+<br/>
+</fieldset>
+
+<button onclick="window.location.href='./mycourses.html'">View Courses</button>
+<button onclick="location.href='./index.html'">Home</button>
+
+   </form> 
+</body>
+</html>
